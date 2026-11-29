@@ -8,7 +8,10 @@
 
 ---
 
-## ✅ Shipped (v1, Nov 26–27, 2026)
+## ✅ Shipped
+**Nov 29, 2026:** catalog grew from 146 to **359 verified cams in 73 countries** (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
+
+### v1 (Nov 26–27, 2026)
 - Real-time 3D globe: live sun position, city lights, ocean glint, golden-hour band
 - **146 verified live cams** on every continent except Antarctica, in 10 categories
 - Fly-to windows tethered to the globe; local time, sun angle, nearby cams, save, share, report
@@ -42,9 +45,13 @@
 - [ ] My Galaxy ideas for Grok: constellations people can name, region clustering, a warp transition into the globe, a spatial index past 10k stars. See `docs/GROK-HANDOFF.md`.
 
 ## 📡 Phase 4: Grow the catalog (ongoing, as many cams as we can find)
-**Goal milestones:** 300 → 500 → 1,000 → 2,500 verified live cams.
+**Goal milestones:** ~~300~~ ✓ → 500 → 1,000 → 2,500 verified live cams.
 
-**Fill the dark spots first:** Antarctica (research stations), Central Asia, Middle East & North Africa, West & Central Africa, Pacific islands, Canada's north, Greenland, Russia's far east, South America's interior, India & South Asia.
+**Fill the dark spots first:** Antarctica (research stations), Central Asia, Middle East & North Africa, West & Central Africa, Pacific islands (Fiji, Tahiti, Samoa), Russia's far east, South America's interior, India & South Asia, mainland China. *(Partly filled Nov 29: Nepal, Greenland, Botswana, Zimbabwe, Guatemala, Jamaica, Caucasus, Midway.)*
+
+**Operator channels to harvest next:** big publishers that run many owner-published cams, such as explore.org, Africam, afarTV, livespotting, feratel, Kyoto City Tourism Association, Webcam Nepal, Mallorca Webcam, Maaxcam (Brazil), Geolan (Brazil), Paesaggi Digitali (Italy), Mount Washington Observatory, EarthCam and Steel Highway Railcams.
+
+**Discovery guides (browse, don't copy):** WorldCam, Camlisted, EarthCam's directory. Use them to learn what exists, then add each cam from the owner's own stream through our checks.
 
 **Category depth:** more wildlife (seasonal: Katmai bears, hawk nests, sea turtle nests, migrations), more aurora/night-sky cams, volcano & weather cams, harbors and canals, mountain huts and ski areas, city squares in every capital.
 
