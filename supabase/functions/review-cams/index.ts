@@ -14,7 +14,7 @@ const json = (body: unknown, status = 200) =>
 
 const COLS = "id,created_at,video_id,name,place,country,lat,lon,tz,category,channel,channel_url,title,owner_attested,contact,note,check_embeddable,check_live,status,reviewed_at,review_note";
 const EDITABLE = ["name", "place", "country", "lat", "lon", "tz", "category"];
-const CATEGORIES = ["city", "nature", "wildlife", "beach", "port", "mountain", "rail", "aviation", "sky", "underwater"];
+const CATEGORIES = ["city", "nature", "wildlife", "beach", "port", "mountain", "rail", "aviation", "sky", "underwater", "sacred"];
 
 function safeEqual(a: string, b: string) {
   if (a.length !== b.length) return false;

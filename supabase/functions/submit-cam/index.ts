@@ -9,7 +9,7 @@ const CORS = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
 };
-const CATEGORIES = ["city", "nature", "wildlife", "beach", "port", "mountain", "rail", "aviation", "sky", "underwater"];
+const CATEGORIES = ["city", "nature", "wildlife", "beach", "port", "mountain", "rail", "aviation", "sky", "underwater", "sacred"];
 const PER_IP_PER_HOUR = 5;
 const MAX_PENDING = 500;
 

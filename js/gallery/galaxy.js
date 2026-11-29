@@ -11,7 +11,7 @@ function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>>
 const gauss = r => { const u = Math.max(1e-6, r()), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
 
 const ARMS = 4;
-const ARM_OF = { city: 0, port: 0, aviation: 0, rail: 1, mountain: 1, discovered: 1, nature: 2, beach: 2, underwater: 2, wildlife: 3, sky: 3 };
+const ARM_OF = { city: 0, port: 0, aviation: 0, rail: 1, mountain: 1, discovered: 1, nature: 2, beach: 2, underwater: 2, wildlife: 3, sky: 3, sacred: 1 };
 const radiusFor = i => 3.5 + 3.1 * Math.sqrt(i + 1);
 
 export function starPosition(cam, index) {

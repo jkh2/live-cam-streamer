@@ -20,5 +20,6 @@ export const CATEGORIES = {
   aviation:   { label: 'Airports',   color: '#ff6fae' },
   sky:        { label: 'Night sky',  color: '#c88bff' },
   underwater: { label: 'Underwater', color: '#3fd0ff' },
+  sacred:     { label: 'Sacred',     color: '#fff0c2' },
   discovered: { label: 'Discovered', color: '#ffffff' },
 };

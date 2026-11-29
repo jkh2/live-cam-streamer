@@ -5,11 +5,12 @@
 1. **Live video only.** No recordings, replays, or still-image cams.
 2. **Only cameras published on purpose.** Each one comes from its owner's own channel, with embedding allowed by the owner. We never scan for devices or show unsecured, private, or "found" cameras.
 3. **People stay in control.** Owners can turn a cam off by disabling embedding or ending the stream. Anyone can report a cam. Nothing community-submitted goes live without human review.
+4. **Freedom of religion.** Houses of worship and holy sites of every faith are welcome, and no religion is censored. Sacred places pass exactly the same checks as any other cam (live, owner-published, embeddable), and none is ever excluded for being religious.
 
 ---
 
 ## ✅ Shipped
-**Nov 29, 2026:** catalog grew from 146 to **757 verified cams in 90 countries**: Claude 617, GrokBot 79, ChatGPT 61 (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
+**Nov 29, 2026:** catalog grew from 146 to **801 verified cams in 93 countries**: Claude 659, GrokBot 81, ChatGPT 61 (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream. New **Sacred** layer (52 cams): Fátima, Lourdes, St. Peter's, Jasna Góra, Medjugorje, Assisi, Cologne and Milan cathedrals, the Western Wall, Mecca and Medina, Siddhivinayak, Swaminarayan mandirs, ISKCON, Gurdwara Bangla Sahib, Sensō-ji and Kyoto's temples and shrines.
 
 ### v1 (Nov 26–27, 2026)
 - Real-time 3D globe: live sun position, city lights, ocean glint, golden-hour band
