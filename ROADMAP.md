@@ -9,7 +9,7 @@
 ---
 
 ## ✅ Shipped
-**Nov 29, 2026:** catalog grew from 146 to **678 verified cams in 84 countries** (with help from ChatGPT; GrokBot now searching too) (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
+**Nov 29, 2026:** catalog grew from 146 to **757 verified cams in 90 countries**: Claude 617, GrokBot 79, ChatGPT 61 (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
 
 ### v1 (Nov 26–27, 2026)
 - Real-time 3D globe: live sun position, city lights, ocean glint, golden-hour band
