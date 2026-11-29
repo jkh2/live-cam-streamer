@@ -11508,6 +11508,38 @@
    "title": "Kailua-Kona Live Webcam | Kona Vista Paradise, Hawaiʻi",
    "added": "2026-11-29",
    "foundBy": "grok"
+  },
+  {
+   "id": "IsJTAdC3-Jw",
+   "name": "Masjid al-Haram & the Kaaba",
+   "place": "Mecca",
+   "country": "Saudi Arabia",
+   "lat": 21.4225,
+   "lon": 39.8262,
+   "tz": "Asia/Riyadh",
+   "category": "city",
+   "source": "youtube",
+   "channel": "قناة القران الكريم",
+   "channelUrl": "https://www.youtube.com/@SaudiQuranTv",
+   "title": "بث مباشر || قناة القرآن الكريم Makkah Live",
+   "added": "2026-11-29",
+   "foundBy": "grok"
+  },
+  {
+   "id": "10aUPlTW8wQ",
+   "name": "Al-Masjid an-Nabawi",
+   "place": "Medina",
+   "country": "Saudi Arabia",
+   "lat": 24.4672,
+   "lon": 39.6111,
+   "tz": "Asia/Riyadh",
+   "category": "city",
+   "source": "youtube",
+   "channel": "قناة السنة النبوية",
+   "channelUrl": "https://www.youtube.com/@SaudiSunnahTv",
+   "title": "بث مباشر || قناة السنة النبوية Madinah Live HD",
+   "added": "2026-11-29",
+   "foundBy": "grok"
   }
  ]
 }
