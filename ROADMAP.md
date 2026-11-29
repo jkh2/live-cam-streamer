@@ -15,7 +15,7 @@
 - Follow the Sun / Wander / Surprise tours; search; place fly-to
 - **My Galaxy:** saved cams as a flyable spiral starfield (concept: James & Grok; first build: Claude)
 - Watch wall (up to 9 cams at once)
-- **Community submissions** (Supabase): checked for real / embeddable / live, a review queue, and an admin review page
+- **Community submissions** (Supabase): anyone can suggest any public live stream; checked for real / embeddable / live, then reviewed in an admin review page
 - Optional YouTube API key: live verification and live search across all of YouTube
 - Nightly GitHub Action that re-verifies every cam (first run: 146/146 live)
 
@@ -50,7 +50,7 @@
 
 **How cams get added:**
 1. **Curated batches** (Claude + James): search per region and category, verify each stream is live and embeddable, place it accurately, set its time zone, and add it to `data/cams.json`.
-2. **Community submissions** through ＋ Add your camera, reviewed in `review.html`.
+2. **Community submissions** through ＋ Add a camera (anyone, any public stream), reviewed in `review.html`.
 3. **Discovery crawler (v2):** finds public web pages that embed live streams (via Common Crawl, never device scanning) and feeds a **review queue**. Nothing it finds goes live without approval. Rejects raw device URLs and default camera paths.
 
 **Checklist for every new cam**

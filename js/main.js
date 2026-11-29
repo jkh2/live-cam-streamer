@@ -612,13 +612,11 @@ function wireSubmit() {
     if (f.name.value.trim().length < 2) return fail('Please give the camera a name.');
     if (!sfPlace) return fail('Please press Find and choose where the camera is.');
     if (!f.category.value) return fail('Please choose what the camera shows.');
-    if (!f.own.checked || !f.public.checked) return fail('Please confirm both statements.');
     $('#sf-send').disabled = true; st.textContent = 'Checking the stream…';
     try {
       await submitCam({
         url: f.url.value, name: f.name.value, place: sfPlace.place, country: sfPlace.country, lat: sfPlace.lat, lon: sfPlace.lon,
         tz: guessTz(sfPlace.lon), category: f.category.value, contact: f.contact.value, note: f.note.value, website: f.website.value,
-        owner_attested: f.own.checked, public_ok: f.public.checked,
       });
       st.className = 'ok'; st.textContent = 'Thank you! Your camera is in the review queue and will appear on the globe once it’s approved.';
       f.reset(); sfPlace = null; $('#sf-places').innerHTML = ''; $('#sf-preview').hidden = true;

@@ -1,4 +1,4 @@
-// submit-cam: public endpoint for "Add your camera".
+// submit-cam: public endpoint for "Add a camera". Anyone may submit any public live stream; reviewers decide fit.
 // Checks the stream is a real, embeddable YouTube video (and live, when YT_API_KEY is set),
 // rate-limits by hashed IP, and stores it as `pending` for human review. Never auto-publishes.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
@@ -61,8 +61,6 @@ Deno.serve(async (req) => {
   if (place.length < 2 || !Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180)
     return json({ ok: false, error: "Please choose where the camera is." }, 400);
   if (!CATEGORIES.includes(category)) return json({ ok: false, error: "Please pick what the camera shows." }, 400);
-  if (body.owner_attested !== true || body.public_ok !== true)
-    return json({ ok: false, error: "Please confirm both statements about the stream." }, 400);
 
   // 1) Does the video exist, and does its owner allow embedding? (oEmbed: 401 = embedding off, 404 = missing)
   const oe = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent("https://www.youtube.com/watch?v=" + videoId)}`);
@@ -101,7 +99,7 @@ Deno.serve(async (req) => {
   const { error } = await db.from("cam_submissions").insert({
     video_id: videoId, name, place, country: country || null, lat, lon, tz: tz || null, category,
     channel: clean(meta.author_name, 120) || null, channel_url: clean(meta.author_url, 300) || null, title: clean(meta.title, 300) || null,
-    owner_attested: true, contact: contact || null, note: note || null, ip_hash: ipHash,
+    owner_attested: false, contact: contact || null, note: note || null, ip_hash: ipHash,
     check_embeddable: true, check_live: checkLive, status: "pending",
   });
   if (error) return json({ ok: false, error: "Something went wrong saving your camera. Please try again." }, 500);

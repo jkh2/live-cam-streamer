@@ -223,6 +223,7 @@ body.in-gallery #top, body.in-gallery #dock, body.in-gallery #stats, body.in-gal
 .sf-place small { display: block; color: var(--nh-dim); font-family: var(--nh-mono); font-size: 11px; margin-top: 2px; }
 .sf-preview { display: flex; gap: 12px; align-items: center; padding: 8px; border-radius: 12px; background: rgba(255,255,255,.03); border: 1px solid var(--nh-line); font-size: 13px; }
 .sf-preview img { width: 128px; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; background: #050a16; flex: none; }
+.sf-preview[hidden] { display: none; }
 .sf-preview.warn { border-color: rgba(255,197,107,.45); }
 .check { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.5; color: #cfd8ee; }
 .check input { margin-top: 3px; accent-color: #7dffb0; width: 16px; height: 16px; flex: none; }

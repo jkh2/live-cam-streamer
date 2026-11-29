@@ -49,7 +49,7 @@ function render() {
           <div><b>${esc(c.title || '(no title)')}</b></div>
           <div>by <a href="${esc(c.channel_url)}" target="_blank" rel="noopener">${esc(c.channel || 'unknown channel')}</a> · <a href="${watchUrl(c.video_id)}" target="_blank" rel="noopener">open on YouTube ↗</a></div>
           <div>Submitted ${new Date(c.created_at).toLocaleString()}${c.reviewed_at ? ` · reviewed ${new Date(c.reviewed_at).toLocaleString()}` : ''}</div>
-          <div>Embeddable <span class="good">✓</span> · Live when submitted ${c.check_live === true ? '<span class="good">✓</span>' : c.check_live === false ? '<span class="warn">✗</span>' : '<span class="warn">not checked (no API key)</span>'} · Owner attested <span class="good">✓</span></div>
+          <div>Embeddable <span class="good">✓</span> · Live when submitted ${c.check_live === true ? '<span class="good">✓</span>' : c.check_live === false ? '<span class="warn">✗</span>' : '<span class="warn">not checked (no API key)</span>'}${c.owner_attested ? ' · Submitted by owner <span class="good">✓</span>' : ''}</div>
           <div><a href="https://www.openstreetmap.org/?mlat=${c.lat}&mlon=${c.lon}#map=15/${c.lat}/${c.lon}" target="_blank" rel="noopener">Check the location on a map ↗</a></div>
         </div>
       </div>

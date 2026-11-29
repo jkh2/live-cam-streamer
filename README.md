@@ -50,7 +50,7 @@ docs/                 integration notes
 Add a repo secret `YT_API_KEY` (a YouTube Data API v3 key). The **Refresh live cams** action runs nightly. It checks each cam is live and embeddable, swaps in the owner's restarted stream when a 24/7 feed changes ids, and marks dead cams `offline` so the app hides them.
 
 ## Community submissions (Supabase)
-Anyone can submit a live stream they own with **＋ Add your camera**. Nothing is published automatically:
+Anyone can suggest any public live stream with **＋ Add a camera**. Reviewers decide what fits. Nothing is published automatically:
 1. The `submit-cam` Edge Function checks the link is a real YouTube video whose owner allows embedding (and that it's live, if a `YT_API_KEY` secret is set). It rate-limits by hashed IP, then stores it as **pending**.
 2. You review at **`/review.html`** (protected by the `ADMIN_KEY` secret): preview the stream, check the location, fix the name, place or time zone, then **Approve** or **Reject**. Approval re-checks embedding first.
 3. Approved cams load onto everyone's globe with a COMMUNITY tag.
