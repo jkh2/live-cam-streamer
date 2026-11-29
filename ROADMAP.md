@@ -9,7 +9,7 @@
 ---
 
 ## ✅ Shipped
-**Nov 29, 2026:** catalog grew from 146 to **359 verified cams in 73 countries** (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
+**Nov 29, 2026:** catalog grew from 146 to **678 verified cams in 84 countries** (with help from ChatGPT; GrokBot now searching too) (Nepal & Everest, Cappadocia, Botswana & Zimbabwe waterholes, Kyoto, Busan, Hanoi, Guatemala volcanoes, Jamaica, Greenland, Midway Atoll, Churchill polar bears, Starbase & Cape Canaveral, and more). Submissions opened to any public stream.
 
 ### v1 (Nov 26–27, 2026)
 - Real-time 3D globe: live sun position, city lights, ocean glint, golden-hour band
@@ -45,7 +45,7 @@
 - [ ] My Galaxy ideas for Grok: constellations people can name, region clustering, a warp transition into the globe, a spatial index past 10k stars. See `docs/GROK-HANDOFF.md`.
 
 ## 📡 Phase 4: Grow the catalog (ongoing, as many cams as we can find)
-**Goal milestones:** ~~300~~ ✓ → 500 → 1,000 → 2,500 verified live cams.
+**Goal milestones:** ~~300~~ ✓ → ~~500~~ ✓ → 1,000 → 2,500 verified live cams.
 
 **Fill the dark spots first:** Antarctica (research stations), Central Asia, Middle East & North Africa, West & Central Africa, Pacific islands (Fiji, Tahiti, Samoa), Russia's far east, South America's interior, India & South Asia, mainland China. *(Partly filled Nov 29: Nepal, Greenland, Botswana, Zimbabwe, Guatemala, Jamaica, Caucasus, Midway.)*
 
@@ -66,6 +66,11 @@
 - [ ] No private homes or interiors, and no people filmed without consent (public streets and venues are fine)
 - [ ] Accurate location (lat/lon to the spot), IANA time zone, category, owner credit
 - [ ] Not a recording, a compilation "tour," or a re-stream of someone else's cams
+
+## 🎥 Phase 4b: Non-YouTube cameras (decision pending)
+Many great owner-published cams live outside YouTube: Live From Iceland, Tahiti Airport Motel, Pago Pago Harbor and the Cumbres & Toltec railyard in Chama (IPCamLive / Brownrice players), plus DOT and road-agency HLS video (Caltrans, MnDOT, DelDOT, VDOT, Norway's Statens vegvesen).
+- Needs: a second player type in the app (HLS via hls.js, and owner iframes) and a `source` field per cam.
+- Permission: YouTube embedding is the owner's built-in consent. For other players, **ask the owner first** (iframes) or follow the agency's open-data terms and credit (HLS). Keep road cams in a separate, optional "Roads" layer.
 
 ## 🛡️ Phase 5: Trust & discovery
 - [ ] **Verified-owner badge:** owner puts a short code in their stream description; the server confirms it via the YouTube API → ✓ badge.
