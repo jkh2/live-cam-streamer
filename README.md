@@ -3,7 +3,7 @@
 
 A real-time 3D globe of **live video cameras that their owners chose to share with the world**. The sunlight on the globe is calculated for this exact moment, so you can watch night fall across continents, see city lights come on, and catch the sunrise wherever it's happening right now.
 
-**Live:** `https://jkh2.github.io/live-cam-streamer/` (once Pages is enabled)
+**Live:** [jameskeithharwood.com/live-cam-streamer](https://jameskeithharwood.com/live-cam-streamer/)
 
 See **[ROADMAP.md](ROADMAP.md)** for what's next.
 
